@@ -17,6 +17,8 @@ builder.Services.AddCors(options =>
             "http://localhost:5500",      
             "http://127.0.0.1:5500",
             "http://localhost:5000",
+            "http://rhselect.runasp.net",
+            "https://rhselect.runasp.net",
             "null"                         
         )
         .AllowAnyMethod()
@@ -47,6 +49,10 @@ app.UseSwaggerUI();
 
 // COMENTE ESTA LINHA PARA EVITAR O AVISO HTTPS
 // app.UseHttpsRedirection();
+
+// HABILITA O SERVIÇO DE ARQUIVOS ESTÁTICOS DA PASTA wwwroot (index.html, css, js)
+app.UseDefaultFiles();
+app.UseStaticFiles();
 
 app.UseCors("PermitirTudo");
 app.UseAuthorization();

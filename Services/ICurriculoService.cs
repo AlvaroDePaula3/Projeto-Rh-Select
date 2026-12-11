@@ -12,7 +12,7 @@ namespace ApiCurriculos.Services
         Task<bool> SalvarNoBancoDeTalentosAsync(int curriculoId, int pontuacao);
         Task<List<TalentoDto>> ListarTalentosAsync();
 
-        Task<byte[]> BaixarTalentoAsync(int talentoId);
+        Task<byte[]?> BaixarTalentoAsync(int talentoId);
         Task<bool> RemoverTalentosAsync(int talentoId);
     }
 }
